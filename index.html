@@ -932,4 +932,258 @@ All Rights Reserved.
 
 </footer>
 
-<!-- PART 4 END -->
+<!-- <!-- PART 5: CSS DESIGN START -->
+
+<style>
+
+/* WHY CHOOSE US */
+
+#why-us {
+    background: #eef3fa;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid #ffc928;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.feature-card div {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: #071a35;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.feature-card p {
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ADMISSION FORM */
+
+.admission-section {
+    background: #ffffff;
+}
+
+.form-container {
+    max-width: 850px;
+    margin: auto;
+    background: #f5f7fb;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #071a35;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5dce7;
+    border-radius: 6px;
+    background: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #0756b5;
+    box-shadow: 0 0 0 3px rgba(7,86,181,0.1);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    background: #0756b5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #071a35;
+}
+
+#formMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    background: #eef3fa;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background: white;
+    padding: 28px 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.contact-card div {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color: #071a35;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #667085;
+    font-size: 14px;
+    margin-bottom: 15px;
+    word-break: break-word;
+}
+
+.contact-card a {
+    color: #0756b5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #071a35;
+    color: white;
+    text-align: center;
+    padding: 50px 0 25px;
+}
+
+footer h2 {
+    font-size: 25px;
+    color: #ffc928;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #d3dce9;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footer-links {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ffc928;
+}
+
+.copyright {
+    border-top: 1px solid #30415b;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+/* MOBILE DESIGN */
+
+@media(max-width: 900px) {
+
+    .features-grid,
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    .features-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container {
+        padding: 20px 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    footer h2 {
+        font-size: 20px;
+    }
+
+}
+
+</style>
+
+<!-- PART 5 END --> 4 END -->
