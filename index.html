@@ -1,1 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>NORTH SPACE SAFETY ACADEMY</title>
+
+<meta name="description" content="North Space Safety Academy - Professional Safety Officer Training Academy.">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #172033;
+}
+
+:root {
+    --navy: #071a35;
+    --blue: #0756b5;
+    --yellow: #ffc928;
+    --white: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    width: 100%;
+    background: var(--navy);
+    color: white;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.logo span {
+    color: var(--yellow);
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--yellow);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 620px;
+    background:
+    linear-gradient(rgba(3,17,39,0.88), rgba(3,17,39,0.88)),
+    url("plant-bg.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 70px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.tag {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--navy);
+    padding: 9px 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--yellow);
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e1e8f2;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: var(--yellow);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 5px 5px 5px 0;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.director-card {
+    width: 290px;
+    background: white;
+    color: var(--navy);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.director-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.director-card h3 {
+    margin-top: 14px;
+    font-size: 21px;
+}
+
+.director-card p {
+    color: var(--blue);
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    color: var(--navy);
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--yellow);
+    margin: auto;
+}
+
+.section-title p {
+    color: #687386;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER START -->
+
+<header>
+<div class="container navbar">
+
+<div class="logo">
+NORTH SPACE<br>
+<span>SAFETY ACADEMY</span>
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<nav id="navMenu">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#course">Course</a>
+<a href="#admission">Admission</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO SECTION START -->
+
+<section class="hero" id="home">
+
+<div class="container hero-content">
+
+<div class="hero-text">
+
+<div class="tag">
+SAFETY PROFESSIONAL ACADEMY PVT. LTD.
+</div>
+
+<h1>
+BUILD YOUR CAREER IN
+<span>SAFETY PROFESSION</span>
+</h1>
+
+<p>
+Welcome to North Space Safety Academy.
+Learn professional safety knowledge and develop
+the skills required to build a career as a Safety Officer.
+</p>
+
+<a href="#admission" class="btn">
+Apply for Admission
+</a>
+
+<a href="#about" class="btn btn-outline">
+Explore Academy
+</a>
+
+</div>
+
+<div class="director-card">
+
+<img src="pankaj-kumar.jpg" alt="Director Pankaj Kumar">
+
+<h3>Pankaj Kumar</h3>
+
+<p>Director</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- PART 1 END - PART 2 WILL CONTINUE BELOW -->
