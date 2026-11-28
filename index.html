@@ -1187,3 +1187,117 @@ footer p {
 </style>
 
 <!-- PART 5 END --> 4 END -->
+
+    <!-- PART 6: JAVASCRIPT START -->
+
+<script>
+
+// MOBILE MENU
+
+function toggleMenu() {
+    const menu = document.getElementById("navMenu");
+    menu.classList.toggle("active");
+}
+
+// MENU CLOSE AFTER CLICK
+
+document.querySelectorAll("#navMenu a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        document.getElementById("navMenu").classList.remove("active");
+    });
+});
+
+
+// ADMISSION FORM
+
+const admissionForm = document.getElementById("admissionForm");
+
+admissionForm.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    const message = document.getElementById("formMessage");
+    const button = admissionForm.querySelector(".submit-btn");
+
+    const formData = new FormData(admissionForm);
+
+    const student = {
+        studentName: formData.get("studentName"),
+        fatherName: formData.get("fatherName"),
+        mobile: formData.get("mobile"),
+        whatsapp: formData.get("whatsapp"),
+        email: formData.get("email"),
+        dob: formData.get("dob"),
+        qualification: formData.get("qualification"),
+        course: formData.get("course"),
+        address: formData.get("address")
+    };
+
+    // GOOGLE SHEETS URL
+    // Apps Script deploy hone ke baad yahan URL dalenge.
+
+    const GOOGLE_SCRIPT_URL = "PASTE_GOOGLE_SCRIPT_URL_HERE";
+
+    if (GOOGLE_SCRIPT_URL === "PASTE_GOOGLE_SCRIPT_URL_HERE") {
+        message.style.color = "red";
+        message.textContent =
+        "Admission system is being configured. Please try again later.";
+        return;
+    }
+
+    button.disabled = true;
+    button.textContent = "Submitting...";
+
+    // WHATSAPP MESSAGE
+
+    const whatsappMessage =
+`NEW ADMISSION APPLICATION
+
+Student Name: ${student.studentName}
+Father's Name: ${student.fatherName}
+Mobile: ${student.mobile}
+WhatsApp: ${student.whatsapp}
+Email: ${student.email}
+Date of Birth: ${student.dob}
+Qualification: ${student.qualification}
+Course: ${student.course}
+Address: ${student.address}`;
+
+    // NORMAL WHATSAPP - FIRST CONTACT
+
+    const whatsappURL =
+    "https://wa.me/919142376039?text=" +
+    encodeURIComponent(whatsappMessage);
+
+    try {
+
+        await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            body: JSON.stringify(student)
+        });
+
+        message.style.color = "green";
+        message.textContent =
+        "Application submitted. Please send your details on WhatsApp.";
+
+        window.location.href = whatsappURL;
+
+        admissionForm.reset();
+
+    } catch(error) {
+
+        message.style.color = "red";
+        message.textContent =
+        "Something went wrong. Please try again.";
+
+    }
+
+    button.disabled = false;
+    button.textContent = "Submit Admission Application";
+
+});
+
+</script>
+
+<!-- PART 6 END -->
