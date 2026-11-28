@@ -454,4 +454,261 @@ professional Safety Officer role.
 </div>
 </section>
 
-<!-- PART 2 END -->
+<!-<!-- PART 3: CSS DESIGN START -->
+
+<style>
+
+/* ABOUT SECTION */
+
+#about {
+    background: #ffffff;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-text h2 {
+    font-size: 27px;
+    color: #071a35;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #596579;
+    margin-bottom: 15px;
+}
+
+.about-details {
+    background: #f1f5fb;
+    padding: 20px;
+    border-left: 4px solid #ffc928;
+    border-radius: 5px;
+    margin: 25px 0;
+}
+
+.about-details p {
+    margin-bottom: 8px;
+    color: #071a35;
+}
+
+.about-box {
+    background: #071a35;
+    color: white;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.about-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.about-box h3 {
+    color: #ffc928;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-box p {
+    line-height: 1.8;
+    color: #e0e7f0;
+}
+
+/* COURSE SECTION */
+
+.course-section {
+    background: #eef3fa;
+}
+
+.course-card {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    border-top: 5px solid #0756b5;
+}
+
+.course-icon {
+    font-size: 55px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    text-align: center;
+    color: #071a35;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.course-card p {
+    text-align: center;
+    color: #596579;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.course-card ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.course-card ul li {
+    padding: 12px;
+    border-bottom: 1px solid #e6eaf0;
+    color: #25344b;
+}
+
+.course-card ul li::before {
+    content: "✓";
+    color: #0756b5;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+.course-card .btn {
+    display: table;
+    margin: 20px auto 0;
+}
+
+/* TRAINING TOPICS */
+
+#topics {
+    background: white;
+}
+
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.topic-card {
+    background: #f4f7fc;
+    padding: 28px 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e4eaf3;
+    transition: 0.3s;
+}
+
+.topic-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+    border-color: #0756b5;
+}
+
+.topic-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.topic-card h3 {
+    color: #071a35;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.topic-card p {
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .topics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 8px 0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 60px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .director-card {
+        width: 260px;
+    }
+
+    .topics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    .course-card {
+        padding: 25px 18px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+
+}
+
+</style>
+
+<!-- PART 3 END -->- PART 2 END -->
