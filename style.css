@@ -128,14 +128,16 @@ nav a:hover::after {
 
 /* HERO SECTION */
 .hero {
+    /* style.css — Part A में नई लाइन */
+.hero {
     min-height: 640px;
     background:
         linear-gradient(120deg, rgba(4, 15, 32, 0.92), rgba(7, 36, 77, 0.84)),
-        url("plant-bg.jpg") center/cover no-repeat;
+        url("https://images.unsplash.com/photo-1581094357636-d20f5936059a?q=80&w=1920&auto=format&fit=crop&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8aW5kdXN0cmlhbCUyMHNhZmV0eSUyMGJsdXJyZWR8ZW58MHx8fHwxNzE2MTI5NTQ0fDA&ixlib=rb-4.0.3&w=1920&blur=60") center/cover no-repeat; /* <--- यह नया ब्लर किया हुआ URL है */
     display: flex;
-    align-items: center;
-    color: var(--white);
-    padding: 80px 0;
+    /* ... बाकी कोड */
+}
+
 }
 
 .hero-content {
