@@ -127,22 +127,17 @@ nav a:hover::after {
 }
 
 /* HERO SECTION */
-.hero {
-    min-height: 640px;
+..hero {
+    min-height: 620px;
     background:
-        radial-gradient(circle at 80% 25%, rgba(245, 184, 0, 0.14), transparent 45%),
-        repeating-linear-gradient(
-            -45deg,
-            rgba(255, 255, 255, 0.025) 0px,
-            rgba(255, 255, 255, 0.025) 2px,
-            transparent 2px,
-            transparent 14px
-        ),
-        linear-gradient(125deg, #040f20 0%, #071e3d 55%, #0b2d5c 100%);
+        linear-gradient(rgba(3, 17, 39, 0.88), rgba(3, 17, 39, 0.88)),
+        url("plant-bg.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
     color: var(--white);
-    padding: 80px 0;
+    padding: 70px 0;
+}
+
 }
 
 }
