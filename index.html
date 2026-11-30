@@ -1300,4 +1300,1222 @@ Address: ${student.address}`;
 
 </script>
 
-<!-- PART 6 END -->
+<!-- PART 6 <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NORTH SPACE SAFETY ACADEMY</title>
+
+<meta name="description" content="North Space Safety Academy - Professional Safety Officer Training Academy.">
+
+<style>
+:root {
+    --navy: #071a35;
+    --blue: #0756b5;
+    --yellow: #ffc928;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #172033;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    background: var(--navy);
+    color: var(--white);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.logo span {
+    color: var(--yellow);
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--yellow);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    color: var(--white);
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 620px;
+    background:
+        linear-gradient(rgba(3, 17, 39, 0.88), rgba(3, 17, 39, 0.88)),
+        url("plant-bg.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    padding: 70px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.tag {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--navy);
+    padding: 9px 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--yellow);
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e1e8f2;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: var(--yellow);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 5px 5px 5px 0;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+
+.director-card {
+    width: 290px;
+    background: var(--white);
+    color: var(--navy);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.director-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.director-card h3 {
+    margin-top: 14px;
+    font-size: 21px;
+}
+
+.director-card p {
+    color: var(--blue);
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+/* SHARED SECTION STYLES */
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    color: var(--navy);
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--yellow);
+    margin: auto;
+}
+
+.section-title p {
+    color: #687386;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+/* ABOUT SECTION */
+#about {
+    background: var(--white);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-text h2 {
+    font-size: 27px;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #596579;
+    margin-bottom: 15px;
+}
+
+.about-details {
+    background: #f1f5fb;
+    padding: 20px;
+    border-left: 4px solid var(--yellow);
+    border-radius: 5px;
+    margin: 25px 0;
+}
+
+.about-details p {
+    margin-bottom: 8px;
+    color: var(--navy);
+}
+
+.about-box {
+    background: var(--navy);
+    color: var(--white);
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.about-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.about-box h3 {
+    color: var(--yellow);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-box p {
+    line-height: 1.8;
+    color: #e0e7f0;
+}
+
+/* COURSE SECTION */
+.course-section {
+    background: #eef3fa;
+}
+
+.course-card {
+    max-width: 650px;
+    margin: auto;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid var(--blue);
+}
+
+.course-icon {
+    font-size: 55px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    text-align: center;
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.course-card p {
+    text-align: center;
+    color: #596579;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.course-card ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.course-card ul li {
+    padding: 12px;
+    border-bottom: 1px solid #e6eaf0;
+    color: #25344b;
+}
+
+.course-card ul li::before {
+    content: "✓";
+    color: var(--blue);
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+.course-card .btn {
+    display: table;
+    margin: 20px auto 0;
+}
+
+/* TRAINING TOPICS */
+#topics {
+    background: var(--white);
+}
+
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.topic-card {
+    background: #f4f7fc;
+    padding: 28px 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e4eaf3;
+    transition: 0.3s;
+}
+
+.topic-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+    border-color: var(--blue);
+}
+
+.topic-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.topic-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.topic-card p {
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* WHY CHOOSE US */
+#why-us {
+    background: #eef3fa;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: var(--white);
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--yellow);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card div {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.feature-card p {
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ADMISSION FORM */
+.admission-section {
+    background: var(--white);
+}
+
+.form-container {
+    max-width: 850px;
+    margin: auto;
+    background: #f5f7fb;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: var(--navy);
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5dce7;
+    border-radius: 6px;
+    background: var(--white);
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(7, 86, 181, 0.1);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    background: var(--blue);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--navy);
+}
+
+#formMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* CONTACT SECTION */
+#contact {
+    background: #eef3fa;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background: var(--white);
+    padding: 28px 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.contact-card div {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #667085;
+    font-size: 14px;
+    margin-bottom: 15px;
+    word-break: break-word;
+}
+
+.contact-card a {
+    color: var(--blue);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 50px 0 25px;
+}
+
+footer h2 {
+    font-size: 25px;
+    color: var(--yellow);
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #d3dce9;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footer-links {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: var(--yellow);
+}
+
+.copyright {
+    border-top: 1px solid #30415b;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 900px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .topics-grid,
+    .features-grid,
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 8px 0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 60px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .director-card {
+        width: 260px;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    .course-card {
+        padding: 25px 18px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .topics-grid,
+    .features-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container {
+        padding: 20px 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    footer h2 {
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER START -->
+<header>
+<div class="container navbar">
+
+<div class="logo">
+NORTH SPACE<br>
+<span>SAFETY ACADEMY</span>
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<nav id="navMenu">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#course">Course</a>
+<a href="#admission">Admission</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO SECTION START -->
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="hero-text">
+
+<div class="tag">
+SAFETY PROFESSIONAL ACADEMY PVT. LTD.
+</div>
+
+<h1>
+BUILD YOUR CAREER IN
+<span>SAFETY PROFESSION</span>
+</h1>
+
+<p>
+Welcome to North Space Safety Academy.
+Learn professional safety knowledge and develop
+the skills required to build a career as a Safety Officer.
+</p>
+
+<a href="#admission" class="btn">
+Apply for Admission
+</a>
+
+<a href="#about" class="btn btn-outline">
+Explore Academy
+</a>
+
+</div>
+
+<div class="director-card">
+
+<img src="pankaj-kumar.jpg" alt="Director Pankaj Kumar">
+
+<h3>Pankaj Kumar</h3>
+
+<p>Director</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT SECTION START -->
+<section id="about">
+<div class="container">
+
+<div class="section-title">
+<h2>About Our Academy</h2>
+<span></span>
+<p>Developing professional skills for a safer working environment.</p>
+</div>
+
+<div class="about-content">
+
+<div class="about-text">
+<h2>Welcome to North Space Safety Academy</h2>
+
+<p>
+North Space Safety Academy is focused on professional
+safety education and practical knowledge. Our aim is
+to help students understand workplace safety,
+industrial hazards and accident prevention.
+</p>
+
+<p>
+We focus on building knowledge, confidence and
+professional skills required for the Safety Officer role.
+</p>
+
+<div class="about-details">
+<p><strong>Director:</strong> Pankaj Kumar</p>
+<p><strong>Registration No.:</strong> 072923</p>
+<p><strong>Academy:</strong> Safety Professional Academy Pvt. Ltd.</p>
+</div>
+
+<a href="#admission" class="btn">Join Our Academy</a>
+</div>
+
+<div class="about-box">
+<div class="about-icon">🦺</div>
+<h3>Safety First</h3>
+<p>
+Safety is not just a rule. It is a responsibility
+for every person at the workplace.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- COURSE SECTION START -->
+<section id="course" class="course-section">
+<div class="container">
+
+<div class="section-title">
+<h2>Our Course</h2>
+<span></span>
+<p>Professional training for your career development.</p>
+</div>
+
+<div class="course-card">
+
+<div class="course-icon">👷</div>
+
+<h3>Safety Officer</h3>
+
+<p>
+Learn workplace safety, hazard identification,
+risk assessment and accident prevention.
+Develop the knowledge required for a
+professional Safety Officer role.
+</p>
+
+<ul>
+<li>Industrial Safety</li>
+<li>Fire Safety</li>
+<li>Health & Safety</li>
+<li>Risk Assessment</li>
+<li>Work Permit System</li>
+<li>Emergency Management</li>
+</ul>
+
+<a href="#admission" class="btn">Apply Now</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- TRAINING TOPICS START -->
+<section id="topics">
+<div class="container">
+
+<div class="section-title">
+<h2>Training Topics</h2>
+<span></span>
+<p>Important safety subjects covered during training.</p>
+</div>
+
+<div class="topics-grid">
+
+<div class="topic-card">
+<div class="topic-icon">🔥</div>
+<h3>Fire Safety</h3>
+<p>Fire prevention, fire classes and fire extinguishers.</p>
+</div>
+
+<div class="topic-card">
+<div class="topic-icon">⚠️</div>
+<h3>Risk Assessment</h3>
+<p>Hazard identification and risk control measures.</p>
+</div>
+
+<div class="topic-card">
+<div class="topic-icon">🪖</div>
+<h3>Personal Protective Equipment</h3>
+<p>Understanding PPE and its correct use.</p>
+</div>
+
+<div class="topic-card">
+<div class="topic-icon">📋</div>
+<h3>Work Permit</h3>
+<p>Understanding permit-to-work systems and procedures.</p>
+</div>
+
+<div class="topic-card">
+<div class="topic-icon">🚑</div>
+<h3>First Aid</h3>
+<p>Basic emergency response and first aid awareness.</p>
+</div>
+
+<div class="topic-card">
+<div class="topic-icon">🏭</div>
+<h3>Industrial Safety</h3>
+<p>Workplace hazards and industrial safety practices.</p>
+</div>
+
+<div class="topic-card">
+<div class="topic-icon">🚨</div>
+<h3>Emergency Management</h3>
+<p>Emergency planning, evacuation and response.</p>
+</div>
+
+<div class="topic-card">
+<div class="topic-icon">📝</div>
+<h3>HSE Management</h3>
+<p>Safety inspection, reporting and safety documentation.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- WHY CHOOSE US START -->
+<section id="why-us">
+<div class="container">
+
+<div class="section-title">
+<h2>Why Choose Our Academy?</h2>
+<span></span>
+<p>Learn, grow and build your professional future.</p>
+</div>
+
+<div class="features-grid">
+
+<div class="feature-card">
+<div>🎓</div>
+<h3>Professional Learning</h3>
+<p>Focus on professional safety knowledge and skills.</p>
+</div>
+
+<div class="feature-card">
+<div>👨‍🏫</div>
+<h3>Expert Guidance</h3>
+<p>Guidance under the direction of Pankaj Kumar.</p>
+</div>
+
+<div class="feature-card">
+<div>📚</div>
+<h3>Safety Knowledge</h3>
+<p>Understand industrial hazards and safety procedures.</p>
+</div>
+
+<div class="feature-card">
+<div>💼</div>
+<h3>Career Development</h3>
+<p>Build knowledge for your Safety Officer career.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ADMISSION SECTION START -->
+<section id="admission" class="admission-section">
+<div class="container">
+
+<div class="section-title">
+<h2>Online Admission Form</h2>
+<span></span>
+<p>Fill in your details to apply for admission.</p>
+</div>
+
+<div class="form-container">
+
+<form id="admissionForm">
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Student Name *</label>
+<input type="text" name="studentName"
+placeholder="Enter your full name" required>
+</div>
+
+<div class="form-group">
+<label>Father's Name *</label>
+<input type="text" name="fatherName"
+placeholder="Enter father's name" required>
+</div>
+
+<div class="form-group">
+<label>Mobile Number *</label>
+<input type="tel" name="mobile"
+placeholder="Enter mobile number"
+pattern="[0-9]{10}" maxlength="10" required>
+</div>
+
+<div class="form-group">
+<label>WhatsApp Number *</label>
+<input type="tel" name="whatsapp"
+placeholder="Enter WhatsApp number"
+pattern="[0-9]{10}" maxlength="10" required>
+</div>
+
+<div class="form-group">
+<label>Email Address</label>
+<input type="email" name="email"
+placeholder="Enter your email">
+</div>
+
+<div class="form-group">
+<label>Date of Birth *</label>
+<input type="date" name="dob" required>
+</div>
+
+<div class="form-group">
+<label>Qualification *</label>
+<select name="qualification" required>
+<option value="">Select Qualification</option>
+<option>10th Pass</option>
+<option>12th Pass</option>
+<option>Graduate</option>
+<option>Diploma</option>
+<option>ITI</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Select Course *</label>
+<select name="course" required>
+<option value="">Select Course</option>
+<option value="Safety Officer">Safety Officer</option>
+</select>
+</div>
+
+<div class="form-group full-width">
+<label>Full Address *</label>
+<textarea name="address"
+placeholder="Enter your full address"
+rows="4" required></textarea>
+</div>
+
+</div>
+
+<button type="submit" class="submit-btn">
+Submit Admission Application
+</button>
+
+<p id="formMessage"></p>
+
+</form>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT SECTION START -->
+<section id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2>Contact Us</h2>
+<span></span>
+<p>Get in touch with our admission team.</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+<div>👨‍💼</div>
+<h3>Director</h3>
+<p>Pankaj Kumar</p>
+</div>
+
+<div class="contact-card">
+<div>📞</div>
+<h3>Admission Contact 1</h3>
+<p>+91 9142376039</p>
+<a href="tel:+919142376039">Call Now</a>
+</div>
+
+<div class="contact-card">
+<div>📞</div>
+<h3>Admission Contact 2</h3>
+<p>+91 9142600198</p>
+<a href="tel:+919142600198">Call Now</a>
+</div>
+
+<div class="contact-card">
+<div>✉️</div>
+<h3>Email Address</h3>
+<p>pankaj.ku497@gmail.com</p>
+<a href="mailto:pankaj.ku497@gmail.com">Send Email</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER START -->
+<footer>
+<div class="container">
+
+<h2>NORTH SPACE SAFETY ACADEMY</h2>
+
+<p>Safety Professional Academy Pvt. Ltd.</p>
+
+<p>Director: Pankaj Kumar</p>
+
+<p>Registration No.: 072923</p>
+
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#course">Course</a>
+<a href="#admission">Admission</a>
+<a href="#contact">Contact</a>
+</div>
+
+<p class="copyright">
+© 2026 North Space Safety Academy.
+All Rights Reserved.
+</p>
+
+</div>
+</footer>
+
+<!-- JAVASCRIPT START -->
+<script>
+// MOBILE MENU
+function toggleMenu() {
+    const menu = document.getElementById("navMenu");
+    menu.classList.toggle("active");
+}
+
+// MENU CLOSE AFTER CLICK
+document.querySelectorAll("#navMenu a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        document.getElementById("navMenu").classList.remove("active");
+    });
+});
+
+// ADMISSION FORM
+const admissionForm = document.getElementById("admissionForm");
+
+admissionForm.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const message = document.getElementById("formMessage");
+    const button = admissionForm.querySelector(".submit-btn");
+    const formData = new FormData(admissionForm);
+
+    const student = {
+        studentName: formData.get("studentName"),
+        fatherName: formData.get("fatherName"),
+        mobile: formData.get("mobile"),
+        whatsapp: formData.get("whatsapp"),
+        email: formData.get("email"),
+        dob: formData.get("dob"),
+        qualification: formData.get("qualification"),
+        course: formData.get("course"),
+        address: formData.get("address")
+    };
+
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzdeK_NP6a5_Ocl5y-l1iYAv5wE9_PudeXPBhIMgTw8M_2yJlaw4kvaS-kms3DuviVr/exec";
+
+    if (GOOGLE_SCRIPT_URL === "PASTE_GOOGLE_SCRIPT_URL_HERE") {
+        message.style.color = "red";
+        message.textContent =
+            "Admission system is being configured. Please try again later.";
+        return;
+    }
+
+    button.disabled = true;
+    button.textContent = "Submitting...";
+
+    const whatsappMessage =
+`NEW ADMISSION APPLICATION
+
+Student Name: ${student.studentName}
+Father's Name: ${student.fatherName}
+Mobile: ${student.mobile}
+WhatsApp: ${student.whatsapp}
+Email: ${student.email}
+Date of Birth: ${student.dob}
+Qualification: ${student.qualification}
+Course: ${student.course}
+Address: ${student.address}`;
+
+    const whatsappURL =
+        "https://wa.me/919142376039?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    try {
+        await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            body: JSON.stringify(student)
+        });
+
+        message.style.color = "green";
+        message.textContent =
+            "Application submitted. Please send your details on WhatsApp.";
+
+        window.location.href = whatsappURL;
+        admissionForm.reset();
+    } catch (error) {
+        message.style.color = "red";
+        message.textContent =
+            "Something went wrong. Please try again.";
+    }
+
+    button.disabled = false;
+    button.textContent = "Submit Admission Application";
+});
+</script>
+
+</body>
+</html>
+END -->
