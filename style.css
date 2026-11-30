@@ -128,14 +128,23 @@ nav a:hover::after {
 
 /* HERO SECTION */
 .hero {
-    /* style.css — Part A में नई लाइन */
-.hero {
     min-height: 640px;
     background:
-        linear-gradient(120deg, rgba(4, 15, 32, 0.92), rgba(7, 36, 77, 0.84)),
-        url("https://images.unsplash.com/photo-1581094357636-d20f5936059a?q=80&w=1920&auto=format&fit=crop&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8aW5kdXN0cmlhbCUyMHNhZmV0eSUyMGJsdXJyZWR8ZW58MHx8fHwxNzE2MTI5NTQ0fDA&ixlib=rb-4.0.3&w=1920&blur=60") center/cover no-repeat; /* <--- यह नया ब्लर किया हुआ URL है */
+        radial-gradient(circle at 80% 25%, rgba(245, 184, 0, 0.14), transparent 45%),
+        repeating-linear-gradient(
+            -45deg,
+            rgba(255, 255, 255, 0.025) 0px,
+            rgba(255, 255, 255, 0.025) 2px,
+            transparent 2px,
+            transparent 14px
+        ),
+        linear-gradient(125deg, #040f20 0%, #071e3d 55%, #0b2d5c 100%);
     display: flex;
-    /* ... बाकी कोड */
+    align-items: center;
+    color: var(--white);
+    padding: 80px 0;
+}
+
 }
 
 }
